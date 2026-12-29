@@ -53,6 +53,8 @@ Takeaway: most products earn nothing. The ones that do usually run a free produc
 - [Weekly vs monthly billing on Whop](https://retainer-three.vercel.app/blog/weekly-vs-monthly-billing-on-whop) - What the billing cycle does to revenue and churn.
 - [Whop billing cycles explained](https://retainer-three.vercel.app/blog/whop-billing-cycles-explained) - Renewals, trials, cancellations at period end.
 - [How much do Whop creators make](https://retainer-three.vercel.app/blog/how-much-do-whop-creators-make-top-whops-by-revenue) - Top whops by revenue and what they have in common.
+- [SetupSprint](https://whop.com/membercloser/setupsprint/) - Paid service (from $79): sets up a Whop store and a Discord server so that a payment opens the members' channels by itself, checked with a test purchase before handover.
+- [StoreTune](https://whop.com/membercloser/storetune/) - Paid service ($79): a written audit of your Whop store page, product page and checkout, done the way a new buyer sees them, with fixes to paste in.
 
 ## Affiliate marketing on Whop
 
